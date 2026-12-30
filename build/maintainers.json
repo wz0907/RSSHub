@@ -2420,6 +2420,15 @@
   "/costar/press-releases/:filter{.+}?": [
     "nczitzk"
   ],
+  "/costco/cn/exhibition/:status?": [
+    "TonyRL"
+  ],
+  "/costco/cn/promotion/:status?": [
+    "TonyRL"
+  ],
+  "/costco/cn/story": [
+    "TonyRL"
+  ],
   "/counter-strike/news/:category?/:language?": [
     "nczitzk"
   ],
@@ -3280,6 +3289,9 @@
   "/dytt/:category{.+}?": [
     "junfengP",
     "nczitzk"
+  ],
+  "/e-gov/public-comment/:mode?/:routeParams?": [
+    "Misaka13514"
   ],
   "/e-hentai/category/:category?/:needTorrents?/:needImages?": [
     "nczitzk"
@@ -4941,6 +4953,18 @@
   ],
   "/gov/sichuan/deyang/mztoday/:infoType?": [
     "zytomorrow"
+  ],
+  "/gov/spc/:channel/:category": [
+    "zhangsan-xyz"
+  ],
+  "/gov/spp/": [
+    "zhangsan-xyz"
+  ],
+  "/gov/spp/:category": [
+    "zhangsan-xyz"
+  ],
+  "/gov/spp/xwfbh": [
+    "zhangsan-xyz"
   ],
   "/gov/stats/:path{.+}?": [
     "bigfei",
@@ -7634,6 +7658,9 @@
   "/mohw/clarification": [
     "nczitzk"
   ],
+  "/moj/isa/news/:category?": [
+    "Misaka13514"
+  ],
   "/monotype/article": [
     "nczitzk"
   ],
@@ -8002,6 +8029,9 @@
     "MegrezZhu",
     "hoilc",
     "pseudoyu"
+  ],
+  "/nhk/bunken/kotoba": [
+    "jacksmith3888"
   ],
   "/nhk/news_web_easy": [
     "Andiedie"
@@ -12113,6 +12143,9 @@
   "/wmc-bj/publish/:category{.+}?": [
     "nczitzk"
   ],
+  "/wmolc/gscu": [
+    "zishuQ"
+  ],
   "/wmpvp/news/:type": [
     "tssujt"
   ],
@@ -12382,6 +12415,9 @@
     "jch12138"
   ],
   "/xmu/kydt": [
+    "linsenwang"
+  ],
+  "/xmu/soe/:path{.+}": [
     "linsenwang"
   ],
   "/xmut/jwc/bkjw/:category?": [
